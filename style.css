@@ -1,0 +1,33 @@
+div{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+
+ul {
+    padding: 0;
+list-style: none;
+display: flex;   
+}
+
+ul>li>a {
+   display: block;
+    color: white;
+    background-color: blueviolet;
+    text-decoration: none;
+    padding: 10px 15px;
+    border: 1px; solid #ccc;
+}
+
+ul>li>a:hover {
+    background-color: white;
+    color: blue;
+}
+
+ul > li:first-child > a {
+    border-radius: 5px 0 0 5px;
+}
+
+ul > li:last-child > a {
+    border-radius: 0 5px 5px 0;
+}
